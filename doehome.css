@@ -1,0 +1,74 @@
+/*PROJETO DOE ©. desenovlvido por Davi Poletto e Grasieli Amaro (CEMEP) em 2025. código feito por Davi com 
+ajuda de IA e de cursos como a RocketSeat.
+favor não utilizar do código sem dar os devidos créditos*/
+body{
+    margin: 0px;
+}
+#divbody{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+#header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #9fc5e8;
+    margin-bottom: 20px;
+}
+.menu-btn{
+    font-size: 30px;
+    cursor: pointer;
+    padding: 15px;
+    width: 2px;
+    font-weight: bold;
+}
+.menu-btn, .h1header{
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #cfe2f3;
+  overflow-x: hidden;
+  transition: 0.3s;
+  padding-top: 60px;
+}
+.sidebar a {
+  padding: 15px 30px;
+  text-decoration: none;
+  font-size: 18px;
+  color: #999999;
+  display: block;
+  transition: 0.2s;
+}
+.sidebar a:hover {
+  background-color: #bcbcbc;
+}
+.content {
+  padding: 20px;
+}
+.h1header{
+    font-family: monospace;
+    font-weight: 400;
+    font-size: 30px;
+    font-style: normal;
+    text-align: left;
+    padding: 9px;
+    margin-left: 5px;
+}
+#divtextoinicial{
+    text-align: center;
+}
+#h4textoinicial{
+    text-align: center;
+    font-family: system-ui,'Segoe UI', Roboto;
+    font-style: oblique;
+    font-weight: 400;
+    font-size: 27px;
+}
